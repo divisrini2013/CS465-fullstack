@@ -5,7 +5,8 @@ const tripsController = require('../controllers/trips');
 
 router
     .route("/trips")
-    .get(tripsController.tripsList); //GET Method routes triplist
+    .get(tripsController.tripsList) //GET Method routes triplist
+    .post(tripsController.tripsAddTrip);
 
 
 
